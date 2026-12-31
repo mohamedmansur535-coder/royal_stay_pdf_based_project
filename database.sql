@@ -46,3 +46,4 @@ WHERE NOT EXISTS (SELECT 1 FROM rooms WHERE room_type='Deluxe Room');
 INSERT INTO rooms(room_type,price,description,image,status)
 SELECT 'Luxury Room',4000,'Spacious luxury room for a relaxing stay.','', 'available'
 WHERE NOT EXISTS (SELECT 1 FROM rooms WHERE room_type='Luxury Room');
+//Test
