@@ -1,0 +1,13 @@
+# Local credentials and secrets
+PASSWORDS.md
+.env
+.env.*
+*.log
+
+# PHP
+vendor/
+
+# OS/editor files
+.DS_Store
+Thumbs.db
+.vscode/
